@@ -1,0 +1,107 @@
+Identify food items from an image.
+Create a five-day dinner menu.
+Prepare a shopping list and calculate the budget.
+
+We will work with the following assumptions:
+The family enjoys chicken, rice, and pasta.
+They like vegetables and home-cooked meals.
+The children prefer simple, non-spicy food.
+They do not want to spend more than 30 minutes on cooking.
+They prefer to use up items already in the refrigerator first. Ensuring that Sam’s meal is free from nuts.
+Purchases and prices are to be calculated in Jordanian Dinars (JOD).
+Food items identified
+Fruit
+Strawberries
+Grapes
+Apples
+Oranges
+Possibly melon or pineapple pieces
+Vegetables
+Carrots
+Red and green bell peppers
+Cherry tomatoes
+Lettuce and leafy greens
+Shredded carrots
+Dairy and protein
+Eggs
+Skyr yogurt
+Other yogurt
+Cream cheese (St Moret)
+Sliced cheese
+Milk
+Possibly packaged cold cuts or meat (contents unclear)
+Condiments
+Ketchup
+Mustard
+Mayonnaise
+Pickles
+Several sauces and preserved foods
+Important: I can also see almond milk on the refrigerator door. We will not use it for Sam. If Sam has a nut allergy, check all ingredient labels for nuts and precautionary cross-contact warnings, and use clean utensils and preparation surfaces.
+Five-day dinner menu
+All meals serve four people and take no more than 30 minutes.
+Day 1 – Chicken and vegetable rice
+Chicken breast
+Rice
+Carrots and bell peppers
+Cherry tomatoes
+Cook chicken with vegetables, add cooked rice and season mildly.
+Day 2 – Creamy vegetable pasta
+Pasta
+Cherry tomatoes
+Leafy greens
+Cream cheese and milk
+Cook pasta, prepare a mild creamy sauce, add vegetables and combine.
+Day 3 – Cheese and vegetable omelette
+Eggs
+Bell peppers
+Tomatoes
+Cheese
+Potatoes (to purchase)
+Make a family-sized omelette and serve with quick pan-fried potato wedges and salad.
+Day 4 – Chicken and vegetable pasta
+Chicken breast
+Remaining pasta
+Carrots
+Peas
+Milk and cream cheese
+Cook chicken and vegetables, add a mild creamy sauce and cooked pasta.
+Day 5 – Egg and vegetable fried rice
+Eggs
+Remaining rice
+Carrots
+Peas
+Bell peppers
+Scramble eggs, add vegetables and cooked rice, then stir-fry gently.
+Shopping list
+The following items are assumed to be missing or insufficient in the refrigerator.
+Item Quantity Estimated price
+Chicken breast 800 g 3.35 JOD
+Rice 1 kg 1.09 JOD
+Pasta 500 g 0.85 JOD
+Frozen peas 400 g 0.79 JOD
+Potatoes 1 kg 0.99 JOD
+Onions 500 g 0.33 JOD
+Total 7.40 JOD
+Budget summary
+Estimated five-day shopping budget
+7.40 JOD
+Number of dinners
+5
+Family members
+4
+Total servings
+20
+Average shopping cost per dinner
+1.48 JOD
+Average cost per person per dinner
+0.37 JOD
+This is the cost of the listed shopping basket, not the full cost of every meal: it assumes you already have sufficient eggs, vegetables, dairy, cooking oil, and basic seasonings.
+Priority: use these refrigerator items first
+To minimize food waste:
+Use leafy greens and strawberries early.
+Use cherry tomatoes and opened dairy products within their safe storage periods.
+Use carrots and bell peppers throughout the week.
+Use eggs and cheese for the third and fifth dinners.
+Nut-safety reminder: Do not use the almond milk or any product whose ingredients or cross-contact status cannot be verified. Check labels on pasta, sauces, dairy products and condiments too.
+My recommendation: This is a budget-conscious plan that uses much of what is already visible in the refrigerator. The estimated additional shopping cost is approximately 7.40 JOD for five dinners for four people.
+

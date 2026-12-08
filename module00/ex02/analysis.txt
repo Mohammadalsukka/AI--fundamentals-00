@@ -1,0 +1,63 @@
+NOTICE PERIOD IN THE LEASE
+
+The lease requires a notice period of THREE (3) MONTHS.
+Reference: Article 6.1 of the tenancy agreement.
+
+REDUCED NOTICE PERIOD
+
+Possible: YES.
+Reduced notice period: ONE (1) MONTH.
+Reason(s):
+The apartment is located in Light City (Ursa Minor Beta), which is officially listed as a high-demand rental area in the appendix of the Housing Code.
+Lumio is relocating its headquarters to Magrathea, and I am following my employer as part of this relocation.
+Article(s) of the Housing Code:
+Article L-213(1): A one-month notice period applies when the home is located in a high-demand rental area.
+Article L-213(2): A one-month notice period applies when the tenant is relocated by their employer.
+The tenant must state the reason in the notice letter and provide supporting evidence when sending it.
+
+EARLIEST DEPARTURE
+
+Letter sent: 8 December 7419.
+Estimated receipt by the landlord: in 2 days (10 December 7419).
+Earliest possible departure without further rent: 10 January 7420.
+Compatible with the move in 5 weeks: YES.
+Explanation:
+According to Article L-214, the notice period starts on the day the landlord receives the notice letter, not the day it is sent.
+Since the reduced notice period is one month, the tenancy can end on 10 January 7420, assuming receipt on 10 December 7419.
+According to Article L-215, the tenant only owes rent and charges during the notice period, unless a new tenant occupies the property earlier with the landlord’s agreement.
+The planned relocation in five weeks (12 January 7420) is compatible with the reduced notice period, provided the property is vacated by the end of the notice period or a later departure is agreed with the landlord.
+
+FORBIDDEN CLAUSES
+Lease clause (article)    What it says    Housing Code article that forbids it
+Article 4.1    Requires the tenant to pay rent exclusively by direct debit.    Article L-220(a)
+Article 4.2    Imposes a penalty of 10% of the rent per week for late payment.    Article L-220(b)
+Article 7.3    Requires the tenant to use an insurance company chosen by the landlord (Vogon Insurance).    Article L-220(d)
+Article 7.5    Completely prohibits keeping any pet.    Article L-220(c)
+
+These clauses are deemed unwritten and have no legal effect. The rest of the contract remains valid.
+
+Note: The pet prohibition is not valid as a general prohibition. The Housing Code allows pets except species classified as dangerous.
+
+Article L-220(e) does not apply because the lease does not require the tenant to pay for the inventory of fixtures.
+NOTICE PERIOD IN THE LEASE
+3 months (Article 6.1).
+
+REDUCED NOTICE PERIOD
+Possible: yes
+Reason(s): Relocation by employer (Lumio moving its headquarters to Magrathea) and the rented home is located in a high-demand rental area (Light City, Ursa Minor Beta). Proof must be enclosed when sending the letter.
+Article(s) of the Housing Code: Article L-213 (1° and 2°) and Appendix (Light City, Ursa Minor Beta); start of notice period governed by Article L-214.
+
+EARLIEST DEPARTURE
+Letter sent: today
+Estimated receipt by the landlord: in 3 days
+Earliest possible departure: in 1 month and 3 days
+Compatible with the move in 5 weeks: yes
+Explanation: Under Article L-213, the notice period is reduced to 1 month for these reasons, starting on the day the landlord receives the notice letter (Article L-214). Leaving in 1 month and 3 days fits the move in 5 weeks without paying extra rent beyond the notice period (Article L-215).
+
+FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|---|---|---|
+| Article 4.1 | Requires payment exclusively by direct debit | Article L-220 (a) |
+| Article 4.2 | Imposes a 10% penalty per week of delay for late payment | Article L-220 (b) |
+| Article 7.3 | Requires insuring the home exclusively with Vogon Insurance | Article L-220 (d) |
+| Article 7.5 | Strictly forbids keeping any pet whatsoever in the home | Article L-220 (c) |

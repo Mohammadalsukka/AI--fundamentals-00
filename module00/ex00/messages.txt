@@ -1,0 +1,121 @@
+MESSAGE 1
+
+Tool used: ChatGPT
+Original prompt:
+write me an email for my boss
+Result:
+ChatGPT generated a generic professional email requesting a meeting with the manager, without specifying the purpose or providing any personal context.
+Of course! What is the purpose of the email?
+For example:
+Requesting leave or a day off.
+Asking for a meeting.
+Apologizing for something.
+Giving a work update.
+Asking for a salary increase.
+General professional communication.
+Tell me what you want to say, and I'll write a professional email in English with an appropriate subject line.
+Improved prompt:
+I am a project manager at Lumio, a company with 40 employees. Our headquarters is moving from Light City to Magrathea in 5 weeks. Write a professional and polite email to my manager Marek asking about the exact moving date and time, what employees need to prepare, and which moving expenses the company will cover. Keep the email concise and professional.
+Result:
+Subject: Questions About the Upcoming Relocation
+
+Dear Marek,
+
+I hope you are doing well.
+
+I understand that the company will be moving its headquarters to Magrathea in five weeks. I would appreciate it if you could clarify a few details:
+
+What is the exact moving date?
+What preparations are employees expected to make?
+Which moving-related expenses will the company cover?
+
+Thank you for your time and guidance. I look forward to hearing from you.
+
+Best regards,
+Project Manager
+[Your Name],
+
+What made the difference:
+Providing the AI with specific context, a clear purpose, and detailed questions made the email more relevant and useful.
+
+
+
+MESSAGE 2
+
+Tool used: ChatGPT
+Original prompt:
+dinner idea
+Result:
+ChatGPT suggested a general dinner idea without considering the number of people, children’s preferences, available time, or dietary habits.
+How about creamy garlic chicken with rice? :poultry_leg:
+A few delicious options:
+Creamy garlic chicken – chicken, garlic, cream, and rice.
+Beef tacos – seasoned beef, cheese, lettuce, and tortillas.
+Chicken stir-fry – chicken, vegetables, and soy sauce.
+Creamy tomato pasta – pasta, tomato sauce, cream, and parmesan.
+I'd go with creamy garlic chicken! 
+Improved prompt:
+I live with my partner and our two children, aged 9 and 6. We are moving to Magrathea in 5 weeks, so we are busy packing boxes. Suggest a quick and easy dinner for our family of four that takes no more than 30 minutes to prepare. We prefer simple homemade meals, chicken, rice, pasta, and vegetables. The children prefer mild flavors and familiar foods. Include the ingredients and preparation steps.
+Result:
+I recommend one-pot creamy chicken and vegetable pasta. It's a family-friendly homemade meal, mild in flavor, easy to prepare, and requires minimal washing up while you're busy packing!
+Creamy chicken and vegetable pasta
+Preparation time: 10 minutes
+Cooking time: 15–20 minutes
+Servings: 4
+Ingredients
+Ingredient Quantity
+Pasta (penne or fusilli) 300 g
+Chicken breast, diced 400 g
+Frozen peas and carrots 1 cup
+Cooking cream 200 ml
+Garlic, minced 1 clove
+Olive oil 1 tbsp
+Grated cheese ½ cup
+Salt To taste
+Mild black pepper A pinch
+Water As needed
+Preparation steps
+Cook the pasta: Boil pasta in salted water according to the package instructions. Drain and set aside.
+Cook the chicken: Heat olive oil in a large pan. Add diced chicken and cook for 6–8 minutes until fully cooked.
+Add vegetables: Add peas, carrots, and garlic. Cook for 3–4 minutes.
+Make the sauce: Pour in the cooking cream, add cheese, salt, and a little black pepper. Stir gently.
+Combine: Add the cooked pasta and mix everything together until well coated.
+Serve: Allow it to cool slightly before serving to the children.
+Why this is a good choice
+Mild flavors suitable for children aged 9 and 6.
+Contains protein, carbohydrates, and vegetables.
+Uses familiar, affordable ingredients.
+Only requires one main cooking pan and a pot.
+Easy to prepare during a busy moving week.
+My tip: Make a little extra and store leftovers in the refrigerator for tomorrow's lunch. One less meal to worry about while packing! 
+
+
+MESSAGE 3
+
+Tool used: ChatGPT
+Original prompt:
+explain pensions
+Result:
+ChatGPT provided a general explanation of pensions, including retirement savings and payments received after people stop working. The explanation was not specifically adapted to a child’s understanding.
+A pension is money you receive after retiring from work to help you cover your living expenses when you are no longer earning a regular salary.
+Think of it as a way of saving money during your working years so you have an income in retirement.
+How does a pension work?
+During your working life:
+You earn a salary.
+A portion of your salary may be deducted every month.
+Your employer may contribute additional money.
+These contributions go into a pension or retirement system.
+After retirement:
+You become eligible to receive regular payments.
+These payments provide income, usually monthly.
+Improved prompt:
+My 9-year-old child asked me why their grandmother does not work anymore. Explain what a pension is in very simple language that a 9-year-old can understand. Use an everyday example and keep the explanation short and friendly.
+Result:
+A pension is money that people receive when they get older and stop working.
+You can explain it to your child like this:
+"Imagine Grandma worked for many years, just like Mum and Dad work now. While she was working, some money was saved for her future. Now that Grandma is retired and doesn't work anymore, she receives some money regularly to help her buy food, clothes, and other things she needs.
+It's a little like saving your pocket money in a piggy bank, so you can use it later when you need it!"
+In simple words: A pension is money people receive after they retire, to help them enjoy life without having to work anymore.
+
+What made the difference:
+Specifying the child’s age, the purpose of the explanation, and the desired simplicity helped the AI adapt its answer to the audience.
